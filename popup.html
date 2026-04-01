@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; width: 250px; padding: 15px; background: #f9f9f9; }
+    h3 { margin-top: 0; color: #333; font-size: 16px; }
+    .setting { margin-bottom: 12px; display: flex; flex-direction: column; gap: 4px; }
+    label { font-size: 13px; color: #555; font-weight: bold; }
+    input[type="text"] { padding: 5px; border: 1px solid #ccc; border-radius: 4px; }
+    .row { display: flex; align-items: center; justify-content: space-between; }
+    .row label { font-weight: normal; }
+    button { margin-top: 10px; width: 100%; padding: 8px; background: #2573df; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+    button:hover { background: #1b5bba; }
+    #status { font-size: 12px; color: green; text-align: center; margin-top: 8px; display: none; }
+  </style>
+</head>
+<body>
+  <h3>Grade Settings</h3>
+  
+  <div class="setting">
+    <label>Canvas Domain (e.g., canvas.edu)</label>
+    <input type="text" id="domain" placeholder="Leave blank for all">
+  </div>
+
+  <div class="setting row">
+    <label>Show on hover only</label>
+    <input type="checkbox" id="hoverOnly">
+  </div>
+
+  <div class="setting">
+    <label>Transparency: <span id="transp-val">10</span>%</label>
+    <input type="range" id="transparency" min="0" max="100" value="10">
+  </div>
+
+  <div class="setting row">
+    <label>Background Color</label>
+    <input type="color" id="bgColor" value="#ffffff">
+  </div>
+
+  <div class="setting row">
+    <label>Text Color</label>
+    <input type="color" id="textColor" value="#2d3b45">
+  </div>
+
+  <button id="saveBtn">Save Settings</button>
+  <div id="status">Saved! Refresh Canvas.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
